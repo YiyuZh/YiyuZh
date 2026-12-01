@@ -1,12 +1,11 @@
 <div align="center">
 
-<a href="https://zenithy.art"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&duration=2600&pause=1000&color=2858D0&center=true&vCenter=true&width=640&height=56&lines=Zenithy+is+making+AI+products;Zenithy+is+making+HireMate;Zenithy+is+making+AI-Interview;Zenithy+is+making+zenithy.art" alt="Zenithy is making AI products" /></a>
-
-<img src="https://img.shields.io/badge/AI%20Application%20Developer-111111?style=flat-square" alt="AI Application Developer" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ABOUT%20ME-2858d0?style=flat-square" alt="About me" />
+<a href="https://zenithy.art">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/cards/banner-dark.svg" />
+    <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/cards/banner-light.svg" width="840" alt="Zenithy is making AI products. The horizon keeps moving, so I keep building." />
+  </picture>
+</a>
 
 I develop AI applications and build them into whole products.<br/>
 *The horizon keeps moving, so I keep building.*
@@ -14,11 +13,69 @@ I develop AI applications and build them into whole products.<br/>
 我做 AI 应用开发，能把想法做成完整的 AI 产品。<br/>
 *地平线一直往前走，所以我一直在造。*
 
-[zenithy.art](https://zenithy.art) · [Blog](https://zenithy.art/blog/) · [Tools](https://zenithy.art/tools/)
+[zenithy.art](https://zenithy.art) · [About](https://zenithy.art/about) · [Blog](https://zenithy.art/blog/) · [Tools](https://zenithy.art/tools/) · [RSS](https://zenithy.art/blog/rss.xml)
 
-<br/>
+<h3>Open source</h3>
 
-<img src="https://img.shields.io/badge/TECH%20STACK-2858d0?style=flat-square" alt="Tech stack" />
+Pull requests to the repositories AI agents run on.
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="stars" /><br/>
+      <sub>62 PRs · SDK, panel, wiki import, offload, storage</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/magpie-community/plugins/pulls?q=is%3Apr+author%3AYiyuZh"><b>magpie-community/plugins</b></a><br/><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-magpie-community-plugins.svg" alt="stars" /><br/>
+      <sub>Provider plugin</sub>
+    </td>
+  </tr>
+</table>
+
+<a href="https://github.com/search?q=is%3Apr+author%3AYiyuZh+-user%3AYiyuZh&type=pullrequests&s=created&o=desc">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/cards/prs-dark.svg" />
+    <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/cards/prs-light.svg" width="840" alt="Recent pull requests" />
+  </picture>
+</a>
+
+<h3>Projects</h3>
+
+<table>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/HireMate"><b>HireMate</b></a></td>
+    <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/ai-interview"><b>ai-interview</b></a></td>
+    <td>AI interview practice</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/dsh-skillflux"><b>dsh-skillflux</b></a></td>
+    <td>Runtime skill manager for DeepSeek Harness: discover, route, mount and unload agent skills</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/grab.dev"><b>grab.dev</b></a></td>
+    <td>Login-free article extraction and Markdown export, with an optional self-hosted archive</td>
+  </tr>
+  <tr>
+    <td><a href="https://zenithy.art"><b>zenithy.art</b></a></td>
+    <td>Personal portal: blog, idea board, an AI assistant over my projects, and small tools such as a cross-device capture app</td>
+  </tr>
+</table>
+
+<h3>Writing</h3>
+
+<a href="https://zenithy.art/blog/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/cards/posts-dark.svg" />
+    <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/cards/posts-light.svg" width="840" alt="Latest writing on zenithy.art" />
+  </picture>
+</a>
+
+<h3>Stack</h3>
 
 <table>
   <tr>
@@ -46,57 +103,9 @@ I develop AI applications and build them into whole products.<br/>
   </tr>
 </table>
 
-<br/>
+<h3>Contributions</h3>
 
-<img src="https://img.shields.io/badge/OPEN%20SOURCE-2858d0?style=flat-square" alt="Open source" />
-
-Pull requests to the repositories AI agents run on.
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
-      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="stars" /><br/>
-      <sub>62 PRs · SDK, panel, wiki import, offload, storage</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/magpie-community/plugins/pulls?q=is%3Apr+author%3AYiyuZh"><b>magpie-community/plugins</b></a><br/><br/>
-      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-magpie-community-plugins.svg" alt="stars" /><br/>
-      <sub>Provider plugin</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://img.shields.io/badge/PROJECTS-2858d0?style=flat-square" alt="Projects" />
-
-<table>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/HireMate"><b>HireMate</b></a></td>
-    <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/ai-interview"><b>ai-interview</b></a></td>
-    <td>AI interview practice</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/dsh-skillflux"><b>dsh-skillflux</b></a></td>
-    <td>Runtime skill manager for DeepSeek Harness: discover, route, mount and unload agent skills</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/grab.dev"><b>grab.dev</b></a></td>
-    <td>Login-free article extraction and Markdown export, with an optional self-hosted archive</td>
-  </tr>
-  <tr>
-    <td><a href="https://zenithy.art"><b>zenithy.art</b></a></td>
-    <td>Personal portal: blog, idea board, an AI assistant over my projects, and small tools such as a cross-device capture app</td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://img.shields.io/badge/MY%20CONTRIBUTION-2858d0?style=flat-square" alt="My contribution" />
+<img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/3d/profile-zenithy.svg" width="840" alt="3D contribution calendar" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YiyuZh/YiyuZh/output/github-snake-dark.svg" />
