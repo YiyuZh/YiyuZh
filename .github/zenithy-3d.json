@@ -1,0 +1,20 @@
+{
+  "type": "normal",
+  "fileName": "profile-zenithy.svg",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#111111",
+  "strongColor": "#b4232a",
+  "weakColor": "#8a8a8a",
+  "radarColor": "#2858d0",
+  "growingAnimation": true,
+  "contribColors": ["#efefef", "#cfcfcf", "#8a8a8a", "#3a3a3a", "#111111"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#e5534b",
+    "weakColor": "#8b949e",
+    "radarColor": "#58a6ff",
+    "contribColors": ["#21262d", "#3d444d", "#6e7681", "#adbac7", "#e6edf3"]
+  }
+}

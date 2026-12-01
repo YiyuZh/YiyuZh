@@ -116,7 +116,8 @@ def main() -> None:
         else:
             state = 'closed'
         # Each pull request, so the About page can list them by state.
-        entry['pulls'].append({'number': item['number'], 'title': item['title'], 'state': state, 'url': item['html_url']})
+        entry['pulls'].append({'number': item['number'], 'title': item['title'], 'state': state, 'url': item['html_url'],
+                               'createdAt': item['created_at'], 'updatedAt': item['updated_at']})
     for entry in upstream.values():
         entry['pulls'].sort(key=lambda pull: -pull['number'])
         detail = json.loads(get(f'https://api.github.com/repos/{entry["repo"]}'))
@@ -133,7 +134,8 @@ def main() -> None:
         'pullRequests': search['total_count'],
         'openSource': sorted(upstream.values(), key=lambda entry: -entry['stars']),
         'repos': [{'name': repo['name'], 'url': repo['html_url'], 'stars': repo['stargazers_count'],
-                   'language': repo.get('language') or '', 'description': repo.get('description') or ''}
+                   'language': repo.get('language') or '', 'description': repo.get('description') or '',
+                   'pushedAt': repo.get('pushed_at') or ''}
                   for repo in sorted(sorted(repos, key=lambda repo: repo['pushed_at'], reverse=True),
                                      key=lambda repo: -repo['stargazers_count'])[:6]],
         'calendar': calendar(page),
