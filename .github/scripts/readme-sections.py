@@ -55,10 +55,11 @@ def slug(repo):
     return re.sub(r"[^a-z0-9]+", "-", repo.lower()).strip("-")
 
 
-def badge(owner, repo, stars):
+def badge(owner, repo):
+    # The count lives in the badge image, so the README text stays the same
+    # from run to run and main only gets a commit when a table really changed.
     src = f"https://raw.githubusercontent.com/{owner}/{owner}/data/badges/stars-{slug(repo)}.svg"
-    count = int(stars or 0)
-    return f'<img src="{src}" alt="{count} star{"" if count == 1 else "s"}" />'
+    return f'<img src="{src}" alt="GitHub stars" />'
 
 
 def counts(repo):
@@ -88,7 +89,7 @@ def open_source(data, owner):
         cells.append(
             '    <td align="center" width="50%">\n'
             f'      <a href="{esc(link)}"><b>{esc(name)}</b></a><br/><br/>\n'
-            f"      {badge(owner, full, repo.get('stars'))}<br/>\n"
+            f"      {badge(owner, full)}<br/>\n"
             f"      <sub>{sub}</sub>\n"
             "    </td>"
         )
@@ -120,7 +121,7 @@ def projects(data, owner, today):
             "  <tr>\n"
             f'    <td><a href="{esc(url)}"><b>{esc(name)}</b></a></td>\n'
             f"    <td>{esc(note)}</td>\n"
-            f"    <td>{badge(owner, f'{owner}/{name}', repo.get('stars'))}</td>\n"
+            f"    <td>{badge(owner, f'{owner}/{name}')}</td>\n"
             f"    <td>{esc(pushed(repo.get('pushedAt'), today))}</td>\n"
             "  </tr>"
         )
