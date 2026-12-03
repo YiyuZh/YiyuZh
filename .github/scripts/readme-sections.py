@@ -28,8 +28,8 @@ import sys
 
 # What the work was, in a line, for repositories whose name alone doesn't say.
 OSS_NOTES = {
-    "mvanhorn/last30days-skill": "GitHub ranking, news coverage, evidence, Windows support",
-    "jingyaogong/minimind": "SFT loss, pretraining windows, agent RL checks, evals",
+    "mvanhorn/last30days-skill": "GitHub picks, news coverage, evidence, video comments, Windows",
+    "jingyaogong/minimind": "Tool rewards, SFT loss, token usage, retrieval evals, distillation memory",
     "TencentCloud/TencentDB-Agent-Memory": "SDK, panel, wiki import, offload, storage",
     "magpie-community/plugins": "Codex-free-api provider plugin",
 }
