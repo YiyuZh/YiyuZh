@@ -3,8 +3,9 @@
 # (a copy of scripts/github-snapshot.py in the Portal repository): the public
 # contribution calendar, stars, repositories and pull requests to other
 # people's repositories. The README's images are drawn from the same data in
-# the same run. Everything goes to the "data" branch as a single commit, so
-# main only changes when a person changes it. The Portal API reads github.json
+# the same run and go to the "data" branch as a single commit. The README's
+# Open source and Projects tables are rewritten from the same data too; main
+# gets a commit only when one of them changed. The Portal API reads github.json
 # through api.github.com and caches it, so the homepage follows within minutes
 # and the server needs no secret.
 name: Update GitHub data
@@ -80,3 +81,16 @@ jobs:
           commit_message: Update GitHub data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # After the badges are on the data branch: the Open source and Projects
+      # tables in README.md, from the same github.json. A push made with
+      # GITHUB_TOKEN starts no other workflow, so this cannot loop.
+      - name: Update the README tables
+        run: |
+          python3 .github/scripts/readme-sections.py --data dist/github.json --readme README.md --owner "${{ github.repository_owner }}"
+          if git diff --quiet -- README.md; then echo "README unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update the README tables from GitHub data"
+          git push origin HEAD:main || echo "main moved since checkout; the next run updates the README"

@@ -6,7 +6,8 @@ github-snapshot.py (copied there as .github/scripts/readme-cards.py) and writes
 to <out>/ (published on the data branch):
 
 - banner-light.svg / banner-dark.svg: the zenithy.art horizon. The Zenithy ring
-  rises out of the horizon line to its zenith, "is making ..." types out, the
+  rises out of the horizon line to its zenith, "is making ..." types out (AI
+  products, then the newest pushes and pull requests in github.json), the
   motto stands on the line, the 無限進步 seal stamps down, and a row of live
   numbers (contributions, pull requests, upstream stars) sits below.
 - prs-light.svg / prs-dark.svg: the five newest pull requests to other
@@ -36,7 +37,8 @@ THEMES = {
     "dark": {"ink": "#e6edf3", "text": "#c9d1d9", "muted": "#8b949e", "faint": "#3d444d", "rule": "#262c33",
              "sun": "#e6edf3", "ring": "#0d1117", "seal": "#e5534b", "chop": "#0d1117", "open": "#adbac7"},
 }
-TYPING = ["is making AI products", "is making HireMate", "is making AI-Interview", "is making zenithy.art"]
+TYPING_LEAD = "is making AI products"
+TYPING_FALLBACK = ["is making HireMate", "is making AI-Interview", "is making zenithy.art"]
 MOTTO = "The horizon keeps moving, so I keep building."
 UA = {"User-Agent": "zenithy-profile-cards"}
 SITE = "https://zenithy.art"
@@ -94,8 +96,34 @@ def seal(theme, x, y, size):
             f'stroke="{c["seal"]}" stroke-width="3"/>{text}</g>')
 
 
+def typing_lines(data):
+    """The banner's four "is making ..." lines: AI products, then the three
+    newest things in github.json, a push to one of my repositories ("is making
+    Codex-free-api") or a pull request to someone else's ("is contributing to
+    last30days-skill"). They follow the six-hourly data, like the stars."""
+    login = str(data.get("login") or "").lower()
+    events = []
+    for repo in data.get("repos") or []:
+        name = str(repo.get("name") or "")
+        if name and name.lower() != login and repo.get("pushedAt"):
+            events.append((repo["pushedAt"], f"is making {name}"))
+    for repo in data.get("openSource") or []:
+        latest = max((pull.get("createdAt") or "" for pull in repo.get("pulls") or []), default="")
+        if latest and repo.get("repo"):
+            events.append((latest, f"is contributing to {repo['repo'].split('/')[-1]}"))
+    picked = []
+    for _, line in sorted(events, reverse=True):
+        if line not in picked:
+            picked.append(line)
+    for line in TYPING_FALLBACK:
+        if line not in picked:
+            picked.append(line)
+    return [TYPING_LEAD] + picked[:3]
+
+
 def banner(data, theme, now):
     c = THEMES[theme]
+    typing = typing_lines(data)
     days = (data.get("calendar") or {}).get("days") or []
     cutoff = (now - dt.timedelta(days=365)).date().isoformat()
     contributions = sum(int(day.get("c") or 0) for day in days if str(day.get("d", "")) > cutoff)
@@ -110,8 +138,8 @@ def banner(data, theme, now):
         row.append(f'<tspan font-weight="700" fill="{c["ink"]}">{esc(value)}</tspan>'
                    f'<tspan fill="{c["muted"]}"> {esc(label)}</tspan>')
     stat_text = f'<tspan fill="{c["faint"]}">   ·   </tspan>'.join(row)
-    lines = "".join(f'<text class="line l{i}" x="0" y="112">{esc(line)}</text>' for i, line in enumerate(TYPING))
-    delays = "".join(f".l{i}{{animation-delay:{i * 3}s}}" for i in range(len(TYPING)))
+    lines = "".join(f'<text class="line l{i}" x="0" y="112">{esc(line)}</text>' for i, line in enumerate(typing))
+    delays = "".join(f".l{i}{{animation-delay:{i * 3}s}}" for i in range(len(typing)))
     sun_x, horizon = 640, 172
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" role="img" aria-label="Zenithy is making AI products. {esc(MOTTO)}">
 <title>Zenithy is making AI products. {esc(MOTTO)}</title>

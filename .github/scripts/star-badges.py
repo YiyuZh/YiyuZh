@@ -6,7 +6,8 @@ count on every README view, through GitHub's image proxy. When shields answers
 slowly the proxy gives up and the README shows "Error Fetching Resource".
 
 This runs in the six-hourly data workflow after github-snapshot.py. For every
-open-source repository in github.json it asks shields.io once for the static
+open-source repository and every one of my own repositories in github.json
+it asks shields.io once for the static
 badge with the same look (label "stars", flat-square, GitHub logo, #2858d0,
 the count shortened as shields does) and writes it to
 <out>/stars-<owner>-<repo>.svg. If shields cannot be reached, the copy already
@@ -77,8 +78,13 @@ def main():
     os.makedirs(args.out, exist_ok=True)
     data = json.load(open(args.data, encoding="utf-8"))
     missing = 0
-    for item in data.get("openSource") or []:
-        repo, stars = item.get("repo"), item.get("stars")
+    # Open-source repositories, then my own (the Projects table), except the
+    # profile repository itself.
+    targets = [(item.get("repo"), item.get("stars")) for item in data.get("openSource") or []]
+    login = str(data.get("login") or args.owner)
+    targets += [(f"{login}/{item.get('name')}", item.get("stars")) for item in data.get("repos") or []
+                if item.get("name") and str(item.get("name")).lower() != login.lower()]
+    for repo, stars in targets:
         if not repo or stars is None:
             continue
         name = badge_name(repo)

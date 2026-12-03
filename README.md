@@ -19,20 +19,34 @@ I develop AI applications and build them into whole products.<br/>
 
 Pull requests to the repositories AI agents run on.
 
+<!-- open-source:start -->
 <table>
   <tr>
-    <td align="center">
-      <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
-      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="stars" /><br/>
-      <sub>62 PRs · SDK, panel, wiki import, offload, storage</sub>
+    <td align="center" width="50%">
+      <a href="https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3AYiyuZh"><b>last30days-skill</b></a><br/><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-mvanhorn-last30days-skill.svg" alt="79788 stars" /><br/>
+      <sub>15 PRs · 6 merged<br/>GitHub ranking, news coverage, evidence, Windows support</sub>
     </td>
-    <td align="center">
+    <td align="center" width="50%">
+      <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="31326 stars" /><br/>
+      <sub>62 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/jingyaogong/minimind/pulls?q=is%3Apr+author%3AYiyuZh"><b>minimind</b></a><br/><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-jingyaogong-minimind.svg" alt="75020 stars" /><br/>
+      <sub>7 PRs · in review<br/>SFT loss, pretraining windows, agent RL checks, evals</sub>
+    </td>
+    <td align="center" width="50%">
       <a href="https://github.com/magpie-community/plugins/pulls?q=is%3Apr+author%3AYiyuZh"><b>magpie-community/plugins</b></a><br/><br/>
-      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-magpie-community-plugins.svg" alt="stars" /><br/>
-      <sub>Provider plugin</sub>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-magpie-community-plugins.svg" alt="409 stars" /><br/>
+      <sub>1 PR · in review<br/>Codex-free-api provider plugin</sub>
     </td>
   </tr>
 </table>
+<!-- open-source:end -->
 
 <a href="https://github.com/search?q=is%3Apr+author%3AYiyuZh+-user%3AYiyuZh&type=pullrequests&s=created&o=desc">
   <picture>
@@ -43,28 +57,52 @@ Pull requests to the repositories AI agents run on.
 
 <h3>Projects</h3>
 
+<!-- projects:start -->
 <table>
   <tr>
-    <td><a href="https://github.com/YiyuZh/HireMate"><b>HireMate</b></a></td>
-    <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/ai-interview"><b>ai-interview</b></a></td>
-    <td>AI interview practice</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/dsh-skillflux"><b>dsh-skillflux</b></a></td>
-    <td>Runtime skill manager for DeepSeek Harness: discover, route, mount and unload agent skills</td>
+    <td><a href="https://github.com/YiyuZh/Codex-free-api"><b>Codex-free-api</b></a></td>
+    <td>Magpie provider plugin: cleans Codex requests and sends them straight to the official OpenAI API</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-codex-free-api.svg" alt="67 stars" /></td>
+    <td>Nov 30</td>
   </tr>
   <tr>
     <td><a href="https://github.com/YiyuZh/grab.dev"><b>grab.dev</b></a></td>
     <td>Login-free article extraction and Markdown export, with an optional self-hosted archive</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-grab-dev.svg" alt="1 star" /></td>
+    <td>Oct 30</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/ai-interview"><b>ai-interview</b></a></td>
+    <td>AI interview practice</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-ai-interview.svg" alt="1 star" /></td>
+    <td>Oct 19</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/dsh-skillflux"><b>dsh-skillflux</b></a></td>
+    <td>Runtime skill manager for DeepSeek Harness: discover, route, mount and unload agent skills</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-dsh-skillflux.svg" alt="2 stars" /></td>
+    <td>Sep 20</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/HireMate"><b>HireMate</b></a></td>
+    <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-hiremate.svg" alt="1 star" /></td>
+    <td>Aug 10</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/schedule-sync"><b>schedule-sync</b></a></td>
+    <td>Account and multi-device sync service for Schedule</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-schedule-sync.svg" alt="1 star" /></td>
+    <td>Apr 26</td>
   </tr>
   <tr>
     <td><a href="https://zenithy.art"><b>zenithy.art</b></a></td>
     <td>Personal portal: blog, idea board, an AI assistant over my projects, and small tools such as a cross-device capture app</td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
+<!-- projects:end -->
 
 <h3>Writing</h3>
 
