@@ -24,19 +24,19 @@ Pull requests to the repositories AI agents run on.
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3AYiyuZh"><b>last30days-skill</b></a><br/><br/>
-      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-mvanhorn-last30days-skill.svg" alt="79788 stars" /><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-mvanhorn-last30days-skill.svg" alt="79816 stars" /><br/>
       <sub>15 PRs · 6 merged<br/>GitHub ranking, news coverage, evidence, Windows support</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
-      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="31326 stars" /><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="31328 stars" /><br/>
       <sub>62 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/jingyaogong/minimind/pulls?q=is%3Apr+author%3AYiyuZh"><b>minimind</b></a><br/><br/>
-      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-jingyaogong-minimind.svg" alt="75020 stars" /><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-jingyaogong-minimind.svg" alt="75047 stars" /><br/>
       <sub>7 PRs · in review<br/>SFT loss, pretraining windows, agent RL checks, evals</sub>
     </td>
     <td align="center" width="50%">
