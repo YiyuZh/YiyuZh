@@ -37,7 +37,7 @@ Pull requests to the repositories AI agents run on.
     <td align="center" width="50%">
       <a href="https://github.com/jingyaogong/minimind/pulls?q=is%3Apr+author%3AYiyuZh"><b>minimind</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-jingyaogong-minimind.svg" alt="GitHub stars" /><br/>
-      <sub>7 PRs<br/>Tool rewards, SFT loss, token usage, retrieval evals, distillation memory</sub>
+      <sub>11 PRs · in review<br/>Tool rewards, SFT loss, token usage, retrieval evals, distillation memory</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/magpie-community/plugins/pulls?q=is%3Apr+author%3AYiyuZh"><b>magpie-community/plugins</b></a><br/><br/>
