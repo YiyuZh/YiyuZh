@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" role="img" aria-label="Zenithy is making AI products. The horizon keeps moving, so I keep building.">
+<title>Zenithy is making AI products. The horizon keeps moving, so I keep building.</title>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif}
+.sun{animation:rise 1.8s cubic-bezier(.16,1,.3,1) .2s both}
+.meridian{stroke-dasharray:4 5;animation:fade 1.2s ease-out .6s both}
+.zenith{animation:fade .6s ease-out 1.4s both}
+.seal{transform-box:fill-box;transform-origin:center;transform:rotate(-5deg);animation:stamp .64s cubic-bezier(.16,1,.3,1) 1.7s both}
+.line{font-size:22px;font-weight:600;fill:#2b2b2b;clip-path:inset(0 100% 0 0);animation:type 12s infinite both}
+.l0{animation-delay:0s}.l1{animation-delay:3s}.l2{animation-delay:6s}.l3{animation-delay:9s}
+@keyframes rise{from{transform:translateY(150px)}to{transform:translateY(0)}}
+@keyframes fade{from{opacity:0}}
+@keyframes stamp{0%{opacity:0;transform:rotate(-12deg) scale(1.6)}55%{opacity:.95;transform:rotate(-4deg) scale(.96)}100%{opacity:.95;transform:rotate(-5deg) scale(1)}}
+@keyframes type{0%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(22,end)}11%{clip-path:inset(0 0 0 0)}23%{opacity:1;clip-path:inset(0 0 0 0)}25%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:reduce){.sun,.meridian,.zenith,.seal{animation:none}.line{animation:none;clip-path:none;opacity:0}.l0{opacity:1}}
+</style>
+<defs><clipPath id="sky"><rect x="0" y="0" width="840" height="172"/></clipPath></defs>
+<text x="0" y="66" font-size="46" font-weight="800" letter-spacing="-1" fill="#111111">Zenithy</text>
+<text class="line l0" x="0" y="112">is making AI products</text><text class="line l1" x="0" y="112">is contributing to minimind</text><text class="line l2" x="0" y="112">is contributing to last30days-skill</text><text class="line l3" x="0" y="112">is making Codex-free-api</text>
+<line class="meridian" x1="640" y1="26" x2="640" y2="172" stroke="#d0d0d0" stroke-width="1"/>
+<text class="zenith" x="640" y="14" text-anchor="middle" font-size="10" font-weight="600" letter-spacing="3" fill="#666666">ZENITH</text>
+<g clip-path="url(#sky)"><g class="sun"><circle cx="640" cy="72" r="40" fill="#111111"/><circle cx="640" cy="72" r="12" fill="none" stroke="#ffffff" stroke-width="7.5"/></g></g>
+<text x="0" y="163" font-size="14" font-weight="650" fill="#111111">The horizon keeps moving, so I keep building.</text>
+<line x1="0" y1="172" x2="840" y2="172" stroke="#111111" stroke-width="1.5"/>
+<g class="seal" font-family="'Noto Serif TC','Songti TC','Source Han Serif TC',PMingLiU,MingLiU,SimSun,serif" font-size="22" font-weight="700" fill="#b4232a"><rect x="768" y="138" width="67" height="67" rx="6" fill="#b4232a" fill-opacity="0.06" stroke="#b4232a" stroke-width="3"/><text x="815.0" y="166.4" text-anchor="middle">無</text><text x="815.0" y="193.4" text-anchor="middle">限</text><text x="788.0" y="166.4" text-anchor="middle">進</text><text x="788.0" y="193.4" text-anchor="middle">步</text></g>
+<text x="0" y="212" font-size="13"><tspan font-weight="700" fill="#111111">483</tspan><tspan fill="#666666"> contributions in the last year</tspan><tspan fill="#d0d0d0">   ·   </tspan><tspan font-weight="700" fill="#111111">91</tspan><tspan fill="#666666"> pull requests to open source</tspan><tspan fill="#d0d0d0">   ·   </tspan><tspan font-weight="700" fill="#111111">81k★</tspan><tspan fill="#666666"> last30days-skill</tspan></text>
+</svg>
