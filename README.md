@@ -40,6 +40,13 @@ Pull requests to the repositories AI agents run on.
       <sub>11 PRs · in review<br/>Tool rewards, SFT loss, token usage, retrieval evals, distillation memory</sub>
     </td>
     <td align="center" width="50%">
+      <a href="https://github.com/tellok/logline/pulls?q=is%3Apr+author%3AYiyuZh"><b>logline</b></a><br/><br/>
+      <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tellok-logline.svg" alt="GitHub stars" /><br/>
+      <sub>3 PRs · in review<br/>Local-first frontend logging for JavaScript and TypeScript: store logs</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://github.com/magpie-community/plugins/pulls?q=is%3Apr+author%3AYiyuZh"><b>magpie-community/plugins</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-magpie-community-plugins.svg" alt="GitHub stars" /><br/>
       <sub>1 PR · in review<br/>Codex-free-api provider plugin</sub>
