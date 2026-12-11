@@ -25,7 +25,7 @@ Pull requests to the repositories AI agents run on.
     <td align="center" width="50%">
       <a href="https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3AYiyuZh"><b>last30days-skill</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-mvanhorn-last30days-skill.svg" alt="GitHub stars" /><br/>
-      <sub>17 PRs · 6 merged<br/>GitHub picks, news coverage, evidence, video comments, Windows</sub>
+      <sub>17 PRs · 15 merged<br/>GitHub picks, news coverage, evidence, video comments, Windows</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
@@ -67,6 +67,12 @@ Pull requests to the repositories AI agents run on.
 <!-- projects:start -->
 <table>
   <tr>
+    <td><a href="https://github.com/YiyuZh/Photograph"><b>Photograph</b></a></td>
+    <td></td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-photograph.svg" alt="GitHub stars" /></td>
+    <td>Dec 11</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/YiyuZh/Codex-free-api"><b>Codex-free-api</b></a></td>
     <td>Magpie provider plugin: cleans Codex requests and sends them straight to the official OpenAI API</td>
     <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-codex-free-api.svg" alt="GitHub stars" /></td>
@@ -95,12 +101,6 @@ Pull requests to the repositories AI agents run on.
     <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
     <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-hiremate.svg" alt="GitHub stars" /></td>
     <td>Aug 10</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/schedule-sync"><b>schedule-sync</b></a></td>
-    <td>Account and multi-device sync service for Schedule</td>
-    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-schedule-sync.svg" alt="GitHub stars" /></td>
-    <td>Apr 26</td>
   </tr>
   <tr>
     <td><a href="https://zenithy.art"><b>zenithy.art</b></a></td>
