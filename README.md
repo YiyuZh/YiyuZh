@@ -37,7 +37,7 @@ Pull requests to the repositories AI agents run on.
     <td align="center" width="50%">
       <a href="https://github.com/jingyaogong/minimind/pulls?q=is%3Apr+author%3AYiyuZh"><b>minimind</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-jingyaogong-minimind.svg" alt="GitHub stars" /><br/>
-      <sub>11 PRs · in review<br/>Tool rewards, SFT loss, token usage, retrieval evals, distillation memory</sub>
+      <sub>12 PRs · in review<br/>Tool rewards, SFT loss, token usage, retrieval evals, distillation memory</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/tellok/logline/pulls?q=is%3Apr+author%3AYiyuZh"><b>logline</b></a><br/><br/>
@@ -70,7 +70,19 @@ Pull requests to the repositories AI agents run on.
     <td><a href="https://github.com/YiyuZh/Photograph"><b>Photograph</b></a></td>
     <td></td>
     <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-photograph.svg" alt="GitHub stars" /></td>
-    <td>Dec 11</td>
+    <td>Dec 14</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/ai-interview"><b>ai-interview</b></a></td>
+    <td>AI interview practice</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-ai-interview.svg" alt="GitHub stars" /></td>
+    <td>Dec 14</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/HireMate"><b>HireMate</b></a></td>
+    <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-hiremate.svg" alt="GitHub stars" /></td>
+    <td>Dec 14</td>
   </tr>
   <tr>
     <td><a href="https://github.com/YiyuZh/Codex-free-api"><b>Codex-free-api</b></a></td>
@@ -85,22 +97,10 @@ Pull requests to the repositories AI agents run on.
     <td>Oct 30</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/YiyuZh/ai-interview"><b>ai-interview</b></a></td>
-    <td>AI interview practice</td>
-    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-ai-interview.svg" alt="GitHub stars" /></td>
-    <td>Oct 19</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/YiyuZh/dsh-skillflux"><b>dsh-skillflux</b></a></td>
     <td>Runtime skill manager for DeepSeek Harness: discover, route, mount and unload agent skills</td>
     <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-dsh-skillflux.svg" alt="GitHub stars" /></td>
     <td>Sep 20</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/HireMate"><b>HireMate</b></a></td>
-    <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
-    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-hiremate.svg" alt="GitHub stars" /></td>
-    <td>Aug 10</td>
   </tr>
   <tr>
     <td><a href="https://zenithy.art"><b>zenithy.art</b></a></td>
