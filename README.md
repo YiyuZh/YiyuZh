@@ -25,19 +25,19 @@ Pull requests to the repositories AI agents run on.
     <td align="center" width="50%">
       <a href="https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3AYiyuZh"><b>last30days-skill</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-mvanhorn-last30days-skill.svg" alt="GitHub stars" /><br/>
-      <sub>17 PRs · 15 merged<br/>GitHub picks, news coverage, evidence, video comments, Windows</sub>
+      <sub>19 PRs · 15 merged<br/>GitHub picks, news coverage, evidence, video comments, Windows</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="GitHub stars" /><br/>
-      <sub>62 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
+      <sub>67 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/jingyaogong/minimind/pulls?q=is%3Apr+author%3AYiyuZh"><b>minimind</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-jingyaogong-minimind.svg" alt="GitHub stars" /><br/>
-      <sub>12 PRs · in review<br/>Tool rewards, SFT loss, token usage, retrieval evals, distillation memory</sub>
+      <sub>15 PRs · 2 merged<br/>Tool rewards, SFT loss, token usage, retrieval evals, distillation memory</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/tellok/logline/pulls?q=is%3Apr+author%3AYiyuZh"><b>logline</b></a><br/><br/>
@@ -67,6 +67,12 @@ Pull requests to the repositories AI agents run on.
 <!-- projects:start -->
 <table>
   <tr>
+    <td><a href="https://github.com/YiyuZh/dsh-skillflux"><b>dsh-skillflux</b></a></td>
+    <td>Runtime skill manager for DeepSeek Harness: discover, route, mount and unload agent skills</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-dsh-skillflux.svg" alt="GitHub stars" /></td>
+    <td>Dec 15</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/YiyuZh/Photograph"><b>Photograph</b></a></td>
     <td></td>
     <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-photograph.svg" alt="GitHub stars" /></td>
@@ -95,12 +101,6 @@ Pull requests to the repositories AI agents run on.
     <td>Login-free article extraction and Markdown export, with an optional self-hosted archive</td>
     <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-grab-dev.svg" alt="GitHub stars" /></td>
     <td>Oct 30</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/dsh-skillflux"><b>dsh-skillflux</b></a></td>
-    <td>Runtime skill manager for DeepSeek Harness: discover, route, mount and unload agent skills</td>
-    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-dsh-skillflux.svg" alt="GitHub stars" /></td>
-    <td>Sep 20</td>
   </tr>
   <tr>
     <td><a href="https://zenithy.art"><b>zenithy.art</b></a></td>
