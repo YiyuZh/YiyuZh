@@ -30,7 +30,7 @@ Pull requests to the repositories AI agents run on.
     <td align="center" width="50%">
       <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="GitHub stars" /><br/>
-      <sub>70 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
+      <sub>72 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
     </td>
   </tr>
   <tr>
