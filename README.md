@@ -25,12 +25,12 @@ Pull requests to the repositories AI agents run on.
     <td align="center" width="50%">
       <a href="https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3AYiyuZh"><b>last30days-skill</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-mvanhorn-last30days-skill.svg" alt="GitHub stars" /><br/>
-      <sub>19 PRs · 17 merged<br/>GitHub picks, news coverage, evidence, video comments, Windows</sub>
+      <sub>21 PRs · 17 merged<br/>GitHub picks, news coverage, evidence, video comments, Windows</sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="GitHub stars" /><br/>
-      <sub>72 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
+      <sub>73 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
     </td>
   </tr>
   <tr>
