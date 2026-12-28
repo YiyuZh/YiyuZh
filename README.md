@@ -30,7 +30,7 @@ Pull requests to the repositories AI agents run on.
     <td align="center" width="50%">
       <a href="https://github.com/TencentCloud/TencentDB-Agent-Memory/pulls?q=is%3Apr+author%3AYiyuZh"><b>TencentDB-Agent-Memory</b></a><br/><br/>
       <img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-tencentcloud-tencentdb-agent-memory.svg" alt="GitHub stars" /><br/>
-      <sub>73 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
+      <sub>74 PRs · 2 merged<br/>SDK, panel, wiki import, offload, storage</sub>
     </td>
   </tr>
   <tr>
@@ -67,6 +67,18 @@ Pull requests to the repositories AI agents run on.
 <!-- projects:start -->
 <table>
   <tr>
+    <td><a href="https://github.com/YiyuZh/ai-interview"><b>ai-interview</b></a></td>
+    <td>AI interview practice</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-ai-interview.svg" alt="GitHub stars" /></td>
+    <td>Dec 28</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YiyuZh/HireMate"><b>HireMate</b></a></td>
+    <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
+    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-hiremate.svg" alt="GitHub stars" /></td>
+    <td>Dec 28</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/YiyuZh/dsh-skillflux"><b>dsh-skillflux</b></a></td>
     <td>Runtime skill manager for DeepSeek Harness: discover, route, mount and unload agent skills</td>
     <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-dsh-skillflux.svg" alt="GitHub stars" /></td>
@@ -76,18 +88,6 @@ Pull requests to the repositories AI agents run on.
     <td><a href="https://github.com/YiyuZh/Photograph"><b>Photograph</b></a></td>
     <td></td>
     <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-photograph.svg" alt="GitHub stars" /></td>
-    <td>Dec 14</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/ai-interview"><b>ai-interview</b></a></td>
-    <td>AI interview practice</td>
-    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-ai-interview.svg" alt="GitHub stars" /></td>
-    <td>Dec 14</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/YiyuZh/HireMate"><b>HireMate</b></a></td>
-    <td>AI hiring assistant: resume parsing, candidate screening, batch first-round review</td>
-    <td><img src="https://raw.githubusercontent.com/YiyuZh/YiyuZh/data/badges/stars-yiyuzh-hiremate.svg" alt="GitHub stars" /></td>
     <td>Dec 14</td>
   </tr>
   <tr>
